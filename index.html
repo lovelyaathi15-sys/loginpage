@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crazy mopile login Page</title>
+    <style>
+    body
+    {
+         background: linear-gradient(rgb(141, 44, 252),black);
+    background-attachment: fixed;
+        margin: 0px;
+        padding: 0px;
+    }
+    .container
+    {
+        top:50%;
+        left:50%;
+        position:absolute;
+        transform:translate(-50%,-50%);
+    }
+    .card
+{
+   padding:50px 50px 50px 50px;
+   background-color: rgb(213, 197, 250);
+   border-radius:30px;
+   box-shadow: 7px 7px 7px 4px rgb(0, 0, 0);
+}
+#field
+{
+    border: none;
+     background:transparent;
+       border-bottom:1.5px solid rgb(10, 10, 10);
+       padding:10px;
+       margin-bottom:20px;
+       width:200px;
+       color:rgb(0, 0, 0);
+}
+#field:hover
+{
+    border:2.5px solid white;
+    padding: 10px;
+}
+#sub
+{
+     border:1px solid rgb(0, 0, 8);
+   padding:10px 20px;
+   background:rgb(1, 173, 216);
+   border-radius:10px;
+    margin-top:50px;
+    margin-left:67px;
+    color: rgb(255, 255, 255);
+}
+#sub:hover{
+
+ border:1px solid rgb(255, 255, 255);
+ background: rgb(0, 0, 0);
+ color:white;
+    font-size: 13px;
+    }
+ h1
+ {
+    text-align: center;
+    font-size: xxx-large;
+    color: white;
+ }   
+
+    </style>
+</head>
+<body>
+    <H1>LOGIN FROM</H1>
+    <div class="container">
+        <div class="card">
+    <input type="text" placeholder="Username" id="field"><br>
+    <input type="password" placeholder="Password" id="field"><br>
+        <a href="#">Forget Password?</a><Br>
+         <input onclick="alert('You have Succesfully Login !')" type="submit"value="submit" Id="sub">    
+        </div>
+    </div>
+</body>
+</html>
